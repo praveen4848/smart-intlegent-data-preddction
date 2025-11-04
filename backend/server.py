@@ -108,7 +108,6 @@ class AnalysisRequest(BaseModel):
     columns: Optional[List[str]] = None
     
 class PreprocessRequest(BaseModel):
-    dataset_id: str
     remove_missing: bool = False
     missing_method: Optional[str] = None
     remove_outliers: bool = False
